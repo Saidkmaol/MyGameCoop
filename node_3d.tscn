@@ -1,3 +1,8 @@
-[gd_scene format=3 uid="uid://cgvpfct6wwpu"]
+[gd_scene load_steps=2 format=3 uid="uid://cgvpfct6wwpu"]
 
-[node name="Node3D" type="Node3D"]
+[sub_resource type="CylinderMesh" id="CylinderMesh_4xowi"]
+
+[node name="main" type="Node3D"]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+mesh = SubResource("CylinderMesh_4xowi")
